@@ -1,0 +1,9 @@
+.tooling/
+node_modules/
+.expo/
+.next/
+.env*
+!.env.example
+*.jks
+*.keystore
+local.properties
